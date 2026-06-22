@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Test</title>
+</head>
+<body>
+    <h1>JS Test Page</h1>
+    <input type="text" id="student-id-input" placeholder="输入学号" value="2024001001">
+    <button id="login-submit-btn">进入南湖</button>
+    <script>
+        console.log('[TEST] Script loaded!');
+        var btn = document.getElementById('login-submit-btn');
+        btn.addEventListener('click', function() {
+            console.log('[TEST] Button clicked!');
+            var input = document.getElementById('student-id-input');
+            alert('学号: ' + input.value);
+        });
+    </script>
+</body>
+</html>

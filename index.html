@@ -3222,13 +3222,13 @@
 
             <div class="login-presets">
                 试试这些学号：<br>
-                <span class="preset-id" data-id="2024001">2024001</span>
+                <span class="preset-id" data-id="2024001001">2024001001</span>
                 ·
-                <span class="preset-id" data-id="2024002">2024002</span>
+                <span class="preset-id" data-id="2024001002">2024001002</span>
                 ·
-                <span class="preset-id" data-id="2024003">2024003</span>
+                <span class="preset-id" data-id="2024001003">2024001003</span>
                 ·
-                <span class="preset-id" data-id="9999999">其他</span>
+                <span class="preset-id" data-id="2024001999">访客模式</span>
             </div>
         </div>
 
@@ -3470,7 +3470,7 @@
                     <div class="avatar-circle profile-avatar-lg" id="pf-avatar">南</div>
                     <div class="profile-nickname" id="pf-nickname">南湖干饭王</div>
                     <div class="profile-title-tag" id="pf-title-tag">校园该溜子</div>
-                    <div class="profile-id" id="pf-id">学号：2024001</div>
+                    <div class="profile-id" id="pf-id">学号：2024001001</div>
                 </div>
 
                 <!-- 统计卡片 -->
@@ -3573,9 +3573,9 @@ const CENTER_POS = [114.334950, 30.509565];
 
         // ========== 预设用户 ==========
         const USERS = {
-            '2024001': { nickname: '南湖干饭王', title: '校园该溜子', avatar: '南', checkIns: [] },
-            '2024002': { nickname: '图书馆常驻人口', title: '初来乍到', avatar: '图', checkIns: [] },
-            '2024003': { nickname: '操场卷王', title: '南湖活地图', avatar: '操', checkIns: [] }
+            '2024001001': { nickname: '南湖干饭王', title: '校园该溜子', avatar: '南', checkIns: [] },
+            '2024001002': { nickname: '图书馆常驻人口', title: '初来乍到', avatar: '图', checkIns: [] },
+            '2024001003': { nickname: '操场卷王', title: '南湖活地图', avatar: '操', checkIns: [] }
         };
 
         // 默认用户（未命中预设学号时）
@@ -5568,7 +5568,7 @@ const CENTER_POS = [114.334950, 30.509565];
             }
 
             // 开始打字
-            setTimeout(typeNext, 300);  // 初始延迟300ms模拟思考
+            setTimeout(typeNext, 150);  // 初始延迟150ms，快速响应
         }
 
         // 滚动到底部
